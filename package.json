@@ -1,0 +1,45 @@
+{
+ "name": "eregistrar-backend",
+ "version": "1.0.0",
+ "main": "dist/server.js",
+ "scripts": {
+  "dev": "tsx watch server.ts",
+  "build": "tsc",
+  "start": "node scripts/bootstrap-start.js",
+  "db:import": "node scripts/import-database.js",
+  "db:schema": "node scripts/import-schema.js",
+  "db:seed": "node scripts/import-seed.js"
+ },
+ "dependencies": {
+  "@types/qrcode": "^1.5.6",
+  "axios": "^1.13.2",
+  "bcryptjs": "^3.0.3",
+  "body-parser": "^2.2.1",
+  "cookie-parser": "^1.4.7",
+  "cors": "^2.8.5",
+  "dotenv": "^17.2.3",
+  "express": "^5.2.1",
+  "jsonwebtoken": "^9.0.3",
+  "multer": "^2.0.2",
+  "mysql2": "^3.15.3",
+  "node-cron": "^4.2.1",
+  "nodemailer": "^8.0.2",
+  "pdfkit": "^0.17.2",
+  "qrcode": "^1.5.4",
+  "sequelize": "^6.37.7"
+ },
+ "devDependencies": {
+  "@types/bcryptjs": "^2.4.6",
+  "@types/cookie-parser": "^1.4.10",
+  "@types/cors": "^2.8.19",
+  "@types/express": "^5.0.6",
+  "@types/jsonwebtoken": "^9.0.10",
+  "@types/multer": "^2.0.0",
+  "@types/node": "^25.0.0",
+  "@types/nodemailer": "^7.0.11",
+  "@types/pdfkit": "^0.17.4",
+  "ts-node": "^10.9.2",
+  "tsx": "^4.21.0",
+  "typescript": "^5.9.3"
+ }
+}
